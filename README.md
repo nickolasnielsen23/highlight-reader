@@ -4,6 +4,8 @@ A single web page for reading the highlights and notes you made on a Kobo e-read
 
 **Open it:** https://nickolasnielsen23.github.io/highlight-reader/
 
+![The sample book open, with highlights marked in the text and listed on the right](docs/screenshot.png)
+
 1. Open the page. It starts with a short sample book so you can see how it works.
 2. Click **Open your files…** and pick the book's `.annot` file, plus the book's `.epub` if you have it.
 3. With the `.epub`, every highlight is marked in the text. Click a highlight on either side to jump to the other.
